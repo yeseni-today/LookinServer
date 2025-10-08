@@ -1,4 +1,5 @@
-//
+#ifdef SHOULD_COMPILE_LOOKIN_SERVER 
+  //
 //  ECOChannelAppInfo.h
 //  EchoSDK
 //
@@ -25,3 +26,4 @@
                appName:(NSString *)appName;
 
 @end
+#endif

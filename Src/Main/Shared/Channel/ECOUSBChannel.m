@@ -1,3 +1,4 @@
+#ifdef SHOULD_COMPILE_LOOKIN_SERVER
 //
 //  ECOUSBChannel.m
 //  Echo
@@ -323,3 +324,4 @@ static dispatch_data_t ECOUSBChannelDispatchDataWithPayload(id payload) {
 }
 
 @end
+#endif

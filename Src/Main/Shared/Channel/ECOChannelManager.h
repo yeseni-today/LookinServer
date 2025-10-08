@@ -1,4 +1,5 @@
-//
+#ifdef SHOULD_COMPILE_LOOKIN_SERVER 
+  //
 //  ECOChannelManager.h
 //  Echo
 //
@@ -67,3 +68,4 @@ typedef void(^ECOChannelRequestAuthStateBlock)(ECOChannelDeviceInfo *device, ECO
 - (void)connectToClientIPAddress:(NSString *)ipAddress;
 
 @end
+#endif

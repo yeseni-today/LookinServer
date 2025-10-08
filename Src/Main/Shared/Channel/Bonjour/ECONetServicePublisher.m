@@ -1,3 +1,4 @@
+#ifdef SHOULD_COMPILE_LOOKIN_SERVER
 //
 //  ECONetServicePublisher.m
 //  Echo
@@ -48,3 +49,5 @@
 }
 
 @end
+
+#endif

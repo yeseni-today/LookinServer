@@ -1,3 +1,4 @@
+#ifdef SHOULD_COMPILE_LOOKIN_SERVER
 //
 //  ECONetServicePublisher.h
 //  Echo
@@ -13,3 +14,4 @@
 - (void)startPublish;
 
 @end
+#endif

@@ -1,3 +1,4 @@
+#ifdef SHOULD_COMPILE_LOOKIN_SERVER
 //
 //  ECONetServiceBrowser.h
 //  Echo
@@ -17,3 +18,5 @@ typedef void(^ECONetServiceBrowserResolvedAddressesBlock)(NSArray<NSData *> *add
 - (void)startBrowsing;
 
 @end
+
+#endif

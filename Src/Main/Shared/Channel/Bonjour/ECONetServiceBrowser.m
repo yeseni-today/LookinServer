@@ -1,3 +1,4 @@
+#ifdef SHOULD_COMPILE_LOOKIN_SERVER
 //
 //  ECONetServiceBrowser.m
 //  Echo
@@ -124,3 +125,5 @@ NSNetServiceBrowserDelegate>
 }
 
 @end
+
+#endif

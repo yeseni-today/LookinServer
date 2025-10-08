@@ -1,4 +1,5 @@
-//
+#ifdef SHOULD_COMPILE_LOOKIN_SERVER 
+  //
 //  ECOBaseChannel.m
 //  Echo
 //
@@ -31,3 +32,4 @@
     return NO;
 }
 @end
+#endif

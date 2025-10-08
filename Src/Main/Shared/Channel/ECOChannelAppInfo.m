@@ -1,4 +1,5 @@
-//
+#ifdef SHOULD_COMPILE_LOOKIN_SERVER 
+  //
 //  ECOChannelAppInfo.m
 //  EchoSDK
 //
@@ -7,6 +8,10 @@
 //
 
 #import "ECOChannelAppInfo.h"
+
+#if TARGET_OS_IPHONE
+#import "UIKit/UIKit.h"
+#endif
 
 static NSString *_ecoUniqueAppId = nil;
 static NSString *_ecoUniqueAppName = nil;
@@ -83,3 +88,4 @@ static NSString *_ecoUniqueAppName = nil;
 }
 
 @end
+#endif

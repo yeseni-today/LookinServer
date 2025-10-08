@@ -1,4 +1,5 @@
-//
+#ifdef SHOULD_COMPILE_LOOKIN_SERVER 
+  //
 //  ECOSocketChannel.m
 //  Echo
 //
@@ -7,7 +8,9 @@
 //
 
 #import "ECOSocketChannel.h"
-#import <CocoaAsyncSocket/GCDAsyncSocket.h>
+// #import <CocoaAsyncSocket/GCDAsyncSocket.h>
+@import CocoaAsyncSocket;
+
 #import <pthread.h>
 #include <string.h>
 
@@ -544,3 +547,4 @@ static NSString *const ECHOAuthorizedDevicesKey = @"echoAuthorizedDevicesKey";
     return _whitelistDevices;
 }
 @end
+#endif

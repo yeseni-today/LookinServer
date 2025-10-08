@@ -1,4 +1,5 @@
-//
+#ifdef SHOULD_COMPILE_LOOKIN_SERVER 
+  //
 //  ECOSocketChannel.h
 //  Echo
 //
@@ -58,3 +59,4 @@ static const int ECOHeadSubType_Data = 1;
                            showAuthAlert:(BOOL)showAuthAlert;
 
 @end
+#endif

@@ -1,4 +1,5 @@
-//
+#ifdef SHOULD_COMPILE_LOOKIN_SERVER 
+  //
 //  ECOChannelDeviceInfo.h
 //  Echo
 //
@@ -47,3 +48,4 @@ typedef NS_ENUM(NSInteger, ECOAuthorizeResponseType) {
 - (NSDictionary *)toJSONObject;
 
 @end
+#endif

@@ -1,4 +1,5 @@
-//
+#ifdef SHOULD_COMPILE_LOOKIN_SERVER
+  //
 //  ECOBaseChannel.h
 //  Echo
 //
@@ -55,3 +56,4 @@ typedef NS_ENUM(NSInteger, ECOChannelConnectType) {
 - (BOOL)isConnected;
 
 @end
+#endif

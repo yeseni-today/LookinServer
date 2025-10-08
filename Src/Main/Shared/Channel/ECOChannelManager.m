@@ -1,4 +1,5 @@
-//
+#ifdef SHOULD_COMPILE_LOOKIN_SERVER 
+  //
 //  ECOChannelManager.m
 //  Echo
 //
@@ -114,3 +115,4 @@
 }
 
 @end
+#endif

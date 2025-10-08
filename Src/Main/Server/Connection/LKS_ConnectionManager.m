@@ -69,6 +69,9 @@ NSString *const LKS_ConnectionDidEndNotificationName = @"LKS_ConnectionDidEndNot
 #if LOOKIN_SERVER_WIRELESS
 		[[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(startWirelessConnection) name:@"Lookin_startWirelessConnection" object:nil];
 		[[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(endWirelessConnection) name:@"Lookin_endWirelessConnection" object:nil];
+      NSLog(@"🚀 Lookin Wireless waiting Lookin_startWirelessConnection notification.");
+#else
+      NSLog(@"🚀 Lookin LOOKIN_SERVER_WIRELESS not enabled.");
 #endif
         [[NSNotificationCenter defaultCenter] addObserverForName:@"Lookin_Export" object:nil queue:[NSOperationQueue mainQueue] usingBlock:^(NSNotification * _Nonnull note) {
             [[LKS_ExportManager sharedInstance] exportAndShare];

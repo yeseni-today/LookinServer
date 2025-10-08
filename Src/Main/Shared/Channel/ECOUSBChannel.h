@@ -1,4 +1,5 @@
-//
+#ifdef SHOULD_COMPILE_LOOKIN_SERVER
+  //
 //  ECOUSBChannel.h
 //  Echo
 //
@@ -27,3 +28,4 @@ typedef void(^ECOUSBChannelDidAttachBlock)(NSString *ipAddress);
 @property (nonatomic, copy) ECOUSBChannelDidAttachBlock attachBlock;
 
 @end
+#endif
